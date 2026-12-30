@@ -3,10 +3,33 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Studio app</title>
+        <meta name="theme-color" content="#18367B" />
+        <title>Version One</title>
     </head>
     <body>
-        <div id="app"></div>
+        <div id="app" aria-label="Version One test widget">
+            <header class="widget-header">
+                <span class="eyebrow">DISPOSABLE TEST WIDGET</span>
+            </header>
+            <main class="widget-body" aria-live="polite">
+                <section class="state-panel loading-panel" data-state="loading" aria-label="Loading">
+                    <span class="skeleton skeleton-title" aria-hidden="true"></span>
+                </section>
+                <section class="state-panel empty-panel" data-state="empty" aria-label="Empty">
+                    <p>Nothing to show yet.</p>
+                    <button type="button" data-action="show">Show version</button>
+                </section>
+                <section class="state-panel error-panel" data-state="error" aria-label="Error">
+                    <p>This test widget could not be displayed.</p>
+                    <button type="button" data-action="retry">Try again</button>
+                </section>
+                <section class="state-panel data-panel" data-state="data" aria-label="Widget content">
+                    <span class="status-label">SYNTHETIC TEXT</span>
+                    <h1>Version One</h1>
+                    <span class="snapshot-label">Static snapshot</span>
+                </section>
+            </main>
+        </div>
         <script type="module" src="/src/main.js"></script>
     </body>
 </html>
