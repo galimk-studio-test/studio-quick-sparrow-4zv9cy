@@ -199,7 +199,6 @@ body {
     font-weight: 750;
     letter-spacing: -0.04em;
     line-height: 1;
-    color: var(--brand-green);
 }
 
 .status-label {
